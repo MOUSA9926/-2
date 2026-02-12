@@ -1,0 +1,22 @@
+{
+  "name": "ملوك البقاء",
+  "short_name": "ملوك البقاء",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "description": "نظام إدارة التنبيهات والوقت لموقع ملوك البقاء",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/942/942748.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/942/942748.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
